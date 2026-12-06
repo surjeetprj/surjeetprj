@@ -23,6 +23,6 @@ Python Backend & AI Engineer based in New Delhi (M.Sc. Computer Science, Univers
 
 #### Connect
 
-- **LinkedIn:** [linkedin.com/in/surjeet-parjapati-222575244](https://www.linkedin.com/in/surjeet-parjapati-222575244/)
+- **LinkedIn:** [linkedin.com/in/surjeetprj](https://www.linkedin.com/in/surjeetprj/)
 - **Email:** `surjeetmsc24@cs.du.ac.in`
 - **Status:** Open to full-time Python Backend, AI SaaS, and Fintech/ERP engineering roles (Immediate Joiner — Delhi NCR or relocation)
