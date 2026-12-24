@@ -10,7 +10,7 @@ Python Backend & AI Engineer based in New Delhi (M.Sc. Computer Science, Univers
 - **[Enterprise AI SQL Analyst Agent](https://github.com/surjeetprj/sql-analyst-agent)**  
   Natural-language SQL analytics service built with **FastAPI**, **async PostgreSQL**, **SQLAlchemy**, **LangGraph**, and **Llama 3.3**. Includes semantic schema context, SQL safety filtering, bounded error-driven retries, **LangSmith** tracing, a Streamlit UI, and **GitHub Actions** CI/CD regression gates.
 
-- **Fintech & ERP Products @ Sisoft Technologies (Software Engineer Intern, Jun – Nov 2026)**  
+- **Fintech & ERP Products @ Sisoft Technologies (Software Engineer Intern, Jun – Dec 2026)**  
   - **BahiAI:** Gemini/Claude structured Pydantic extraction pipelines (invoices, credit notes, POs) with deterministic GST/HSN checks (`0.01` rounding tolerance), interactive **PySide6** review screens, SQLAlchemy/SQLite persistence, and **TallyPrime HTTP/XML** voucher automation.
   - **BahiMoney:** MSME receivables and reconciliation desktop app built with **PySide6**, **SQLAlchemy**, **Alembic**, and **SQLite**, featuring live Tally XML sync, local read models for offline financial-year filtering, ledger GUID tracking, and a Sync Issue Center.
   - **Innoforia Tally Connector:** Hexagonal Architecture bidirectional sync service between cloud accounting REST APIs (`HTTPX`) and TallyPrime XML endpoints, using a single-threaded Tally gateway, **Huey** task queues, Windows DPAPI credential storage, write-ahead intent recovery, and non-blocking **PySide6** UI workers — backed by **1,030+ offline pytest tests** and Ruff linting.
